@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">StudyLive ESL</title>
+  <defs>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#9333ea"/>
+      <stop offset="1" stop-color="#4338ca"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="62" height="62" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#violet)"/>
+    <path d="M0 55C17 39 40 57 64 30V64H0Z" fill="#312e81" opacity=".24"/>
+    <!-- Open book -->
+    <path d="M13 25Q23 21 32 29Q41 21 51 25L48 44Q39 41 32 48Q24 41 10 44Z" fill="#c4b5fd"/>
+    <path d="M15 20Q25 18 32 26V45Q23 37 12 40Z M32 26Q40 19 50 21L47 40Q39 38 32 45Z" fill="#fff"/>
+    <path d="M18 26Q24 25 28 29M17 32Q23 31 28 35M36 29Q41 25 45 27M36 35Q40 32 44 33" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- Speech bubble -->
+    <path d="M36 9C36 4 54 4 54 12S45 20 41 17L36 20L38 14Q36 12 36 9Z" fill="#fff"/>
+    <g fill="#6d28d9"><circle cx="40.5" cy="11.5" r="1.4"/><circle cx="45" cy="11.5" r="1.4"/><circle cx="49.5" cy="11.5" r="1.4"/></g>
+    <!-- Golden accent -->
+    <path d="M15 46Q36 56 52 36Q50 48 32 52Q22 53 15 46Z" fill="#fbbf24"/>
+    <path d="M13 16L8 13M17 12L14 7M23 10L22 5" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Outlined ESL lettering, independent of installed fonts -->
+    <g fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 54H19V60H24M19 57H23"/>
+      <path d="M34 54H30Q27 54 27 55.5T30 57H31Q34 57 34 58.5T31 60H27"/>
+      <path d="M38 54V60H44"/>
+    </g>
+  </g>
+</svg>
