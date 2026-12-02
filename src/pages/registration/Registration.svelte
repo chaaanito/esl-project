@@ -3,7 +3,7 @@
    // Supply onRegister from your application's authentication layer.
    type RegistrationData = { name: string; email: string; password: string }
    let {
-      brand = 'StudyLive',
+      brand = 'ESL PRO',
       homeHref = '/',
       loginHref = '/login',
       imageBase = '/images',

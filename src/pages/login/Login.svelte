@@ -3,7 +3,7 @@
    // Supply onLogin from your application's authentication layer.
    type LoginData = { email: string; password: string; remember: boolean }
    let {
-      brand = 'StudyLive',
+      brand = 'ESL PRO',
       homeHref = '/',
       registerHref = '/register',
       forgotPasswordHref = '',

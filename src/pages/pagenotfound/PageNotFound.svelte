@@ -2,7 +2,7 @@
    // Svelte 5 + Tailwind CSS 4 + DaisyUI 5.
    // Asset: public/images/page-not-found.webp
    let {
-      brand = 'StudyLive',
+      brand = 'ESL PRO',
       homeHref = '/',
       loginHref = '/login',
       imageBase = '/images',
